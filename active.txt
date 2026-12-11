@@ -1,1 +1,1 @@
-lummi | 1 | USER
+lummi | 1 | ADMIN
